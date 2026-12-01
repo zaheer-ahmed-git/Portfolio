@@ -1,0 +1,19 @@
+# Zaheer Ahmed
+
+> AI engineer working on LLM systems, retrieval-augmented generation (RAG), agentic AI and explainable AI. M2 Complex Systems Engineering student at EILCO / Université du Littoral Côte d'Opale (Calais, France), with a research internship at LISIC.
+
+Looking for a 6-month internship (AI engineer, LLM / RAG / agentic AI, applied ML, research engineer in LLM, XAI or NLP) starting after 25 January 2027.
+
+## Profiles
+- Website: https://www.zaheerai.pro/
+- GitHub: https://github.com/zaheer-ahmed-git
+- LinkedIn: https://www.linkedin.com/in/zaheerahmedabbasi
+- Hugging Face: https://huggingface.co/ZaheerAA
+- Kaggle: https://www.kaggle.com/zaheerahmed1122
+- X: https://x.com/Zaheer_AhmedA
+
+## Selected projects
+- [Autonomous Research Agent](https://github.com/zaheer-ahmed-git/ResearchMind-Autonomous-Multi-Agent-Research-Assistant): LangGraph, FastAPI, Next.js multi-agent research assistant with citation-grounded reports.
+- [RAG-Powered Knowledge Base](https://github.com/zaheer-ahmed-git/RAG-Powered-Knowledge-Base): hybrid FAISS + BM25 retrieval with RRF fusion, MMR reranking and LangChain answers.
+- [Multi-Agent Workflow Automation](https://github.com/zaheer-ahmed-git/LLM-Travel-Argumentation-Agent): OpenAI Agents SDK and FastAPI orchestration with a QC reviewer gate and PostgreSQL memory.
+- [Explainable Medication Recommender](https://github.com/zaheer-ahmed-git/Explainable-Medication-Recommender): explainable medication recommendation research pipeline.
